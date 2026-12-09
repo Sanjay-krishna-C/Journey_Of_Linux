@@ -63,7 +63,7 @@ The purpose is to maintain an honest record of what I have actually studied and 
 ## 6. Repository Structure
 
 The repository will gradually grow as I progress through the roadmap.
-
+```text
 Journey_Of_Linux/
 │
 ├── README.md
@@ -82,7 +82,7 @@ Journey_Of_Linux/
 │
 └── Resources/
     └── README.md
-
+```
 Only days that I have actually started or completed will be documented.
 
 ## 7. A Note

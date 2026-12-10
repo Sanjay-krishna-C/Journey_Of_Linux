@@ -1,0 +1,157 @@
+# Day 1 – Linux Fundamentals
+
+Today I learned about several basic Linux commands used to identify the current user, inspect system information, understand hardware specifications, and check memory and storage usage.
+
+**Today is DAY 1. I'm starting this cybersecurity learning journey with the basics!**
+
+---
+
+## 1. Linux Commands – Basic Reference
+
+### File and Directory Management
+
+| Command | Usage / Explanation |
+|---|---|
+| `cat` | Displays the contents of a file. |
+| `mkdir` | Creates a new directory. |
+| `rmdir` | Removes an empty directory. |
+| `rm` | Deletes files or directories. |
+| `mv` | Moves or renames files and directories. |
+| `touch` | Creates an empty file or updates its timestamp. |
+| `cp` | Copies files and directories. |
+| `pwd` | Displays the current working directory. |
+| `cd` | Changes the current working directory. |
+| `ls` | Lists files and directories. |
+
+### File Content and Text Processing
+
+| Command | Usage / Explanation |
+|---|---|
+| `echo` | Displays text or values in the terminal. |
+| `diff` | Compares two files and displays their differences. |
+| `uniq` | Identifies or removes adjacent duplicate lines in text. |
+| `grep` | Searches for specific text or patterns within files or input. |
+| `nano` | Opens a terminal-based text editor for creating and editing files. |
+
+### Permissions and Ownership
+
+| Command | Usage / Explanation |
+|---|---|
+| `chmod` | Changes file and directory permissions. |
+| `chown` | Changes the ownership of files and directories. |
+| `sudo` | Executes a command with elevated privileges, usually as the root user. |
+
+### Input and Output Operators
+
+| Operator | Usage / Explanation |
+|---|---|
+| `>` | Redirects output to a file, overwriting its existing contents. |
+| `>>` | Redirects output to a file, appending it to existing contents. |
+| ` | ` | Pipe operator; passes the output of one command as input to another command. |
+
+### Terminal Interaction
+
+| Command | Usage / Explanation |
+|---|---|
+| `clear` | Clears the visible terminal screen. |
+| `history` | Displays previously executed commands from the shell history. |
+
+---
+
+## 2. System Information and Hardware Commands
+
+### 1. `whoami`
+
+- Displays the username of the currently logged-in user.
+- Helps identify which user account is being used in the current session.
+
+### 2. `uname -a`
+
+- Displays all available system information provided by the `uname` command.
+- The output includes the kernel name, hostname, kernel release, kernel version, machine architecture and operating system information (where supported).
+
+**Note:**
+- `-a` is called a command-line option (also commonly known as a flag).
+- Linux commands support different options that modify their behaviour. Exploring these options will be part of my ongoing learning.
+
+### 3. `man`
+
+- Stands for Manual.
+- Provides detailed documentation about Linux commands.
+- Explains how a command works, its available options, usage and other relevant information.
+
+### 4. `--help`
+
+- Displays a command's help information.
+- Provides a quick reference to its available options and usage.
+- Similar to `man`, but generally provides shorter documentation.
+
+### 5. `hostnamectl`
+
+- Displays information about the system's hostname and operating system.
+- Provides details such as the operating system, kernel, machine ID, hardware architecture and virtualization information (when available).
+
+### 6. `lscpu`
+
+- Displays detailed information about the system's CPU architecture and processor.
+- Provides information such as CPU architecture, CPU model, number of CPUs, cores, threads, sockets, CPU cache and CPU vulnerability status (when available).
+- Gathers information from sources including `/proc/cpuinfo` and system interfaces.
+
+### 7. `free -h`
+
+- Displays information about the system's memory usage.
+- Shows total memory, used memory, free memory, available memory and swap memory.
+- Also provides information about buffers and cache.
+- The information is primarily gathered from `/proc/meminfo`.
+- `-h` makes the displayed sizes human-readable (KB, MB, GB).
+**What is a Swap memory?**
+
+It is a extra space used by the Operating System when the RAM is under pressure. 
+  
+### 8. `lsblk`
+
+- Displays information about available block storage devices and their partitions.
+- Helps identify disks, partitions and their mount points.
+- Gathers information from system interfaces such as sysfs and udev.
+
+### 9. `df -h`
+
+- Displays disk-space usage for mounted filesystems.
+- Shows the total size, used space, available space and percentage of storage used.
+- Also displays where each filesystem is mounted.
+- `-h` makes storage sizes human-readable.
+
+**What is a filesystem?**
+
+A filesystem is a method used by an operating system to organize, store, manage and retrieve data on a storage device. It defines how files and directories are structured and accessed.
+
+**Important Note:**
+- `df` generally displays mounted filesystems rather than every filesystem present on the system.
+
+---
+
+## 3. Day 1 – Key Takeaways
+
+Today I learned how to:
+
+- Identify the currently logged-in user.
+- Retrieve Linux kernel and system information.
+- Access command documentation using `man` and `--help`.
+- Identify CPU architecture and hardware specifications.
+- Understand RAM and swap memory usage.
+- Identify storage devices and their partitions.
+- Check filesystem capacity and disk-space usage.
+- Understand command-line options and their purpose.
+- Recognize commonly used Linux commands and their functions.
+
+## 4. Learning Reflection
+
+Day 1 was focused on understanding the Linux environment and learning how to inspect the system.
+
+I started exploring commands that help retrieve information about the operating system, kernel, hardware, memory and storage.
+
+I also learned about command-line options and how Linux provides documentation through manual pages and help options.
+
+This is the foundation of my Linux learning journey, and I will continue building on these fundamentals as I progress through my cybersecurity roadmap.
+
+**Day 1 : Completed! ;) **

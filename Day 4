@@ -1,0 +1,125 @@
+# Day 4 – Linux Permissions and Ownership
+
+Today I learned how Linux manages file and directory permissions and how ownership determines which users and groups have access to system resources.
+
+**Today is DAY 4. I'm learning how Linux controls access to files and directories!**
+
+---
+
+## 1. Understanding Linux Permissions
+
+Linux uses permissions to control what users can do with files and directories.
+
+The three basic permission types are:
+
+| Permission | Symbol | Meaning |
+|---|---|---|
+| Read | `r` | Allows reading a file or listing directory contents. |
+| Write | `w` | Allows modifying a file or changing directory contents. |
+| Execute | `x` | Allows executing a file or accessing a directory. |
+
+## 2. Understanding Permission Categories
+
+Linux permissions are generally organized into three categories:
+
+| Category | Meaning |
+|---|---|
+| Owner | The user who owns the file or directory. |
+| Group | The group associated with the file or directory. |
+| Others | All other users who are neither the owner nor members of the associated group. |
+
+For example, a permission string such as:
+
+`-rwxr-xr--`
+
+Can be understood as:
+
+- `-` – Regular file.  ( if d - its a directory , if l - its a soft link flle )
+- `rwx` – Owner has read, write, and execute permissions. 
+- `r-x` – Group has read and execute permissions.
+- `r--` – Others have read permission only.
+
+## 3. Linux Commands – Permissions and Ownership
+
+| Command | Usage / Explanation |
+|---|---|
+| `chmod` | Changes the permissions of files and directories. |
+| `chown` | Changes the ownership of files and directories. |
+
+### 1. `chmod`
+
+- Stands for change mode.
+- Used to modify file and directory permissions.
+- Supports symbolic and numeric permission modes.
+
+**Symbolic mode examples:**
+
+- `chmod u+x filename` – Adds execute permission for the owner.
+- `chmod u-x filename` – Removes execute permission from the owner.
+- `chmod g+w filename` – Adds write permission for the group.
+
+**Numeric mode:**
+
+Linux also supports numerical permission values:
+
+| Number | Permission |
+|---|---|
+| `4` | Read |
+| `2` | Write |
+| `1` | Execute |
+
+These values can be combined:
+
+- `7` – Read, write, and execute.
+- `6` – Read and write.
+- `5` – Read and execute.
+- `4` – Read only.
+
+For example:
+
+`chmod 755 filename`
+
+This sets the owner permissions to read, write, and execute, while the group and others receive read and execute permissions.
+
+### 2. `chown`
+
+- Stands for change owner.
+- Used to change the ownership of a file or directory.
+- Ownership changes may require administrative privileges.
+
+**Important:** Practise `chown` only where permitted, as specified in the roadmap. Avoid changing ownership of important system files.
+
+## 4. Day 4 – Practical Task
+
+As part of today's roadmap:
+
+- Create a disposable test directory.
+- Practise `chmod` using symbolic permission modes.
+- Practise `chmod` using numeric permission modes.
+- Practise `chown` only where permitted.
+- Explain read, write, and execute permissions.
+- Understand how permissions apply to the owner, group, and others.
+
+## 5. Day 4 – Key Takeaways
+
+Today I learned how to:
+
+- Understand Linux read, write, and execute permissions.
+- Identify the owner, group, and others permission categories.
+- Read a Linux permission string.
+- Modify permissions using `chmod`.
+- Understand symbolic permission modes.
+- Understand numeric permission modes.
+- Understand file and directory ownership using `chown`.
+
+## 6. Learning Reflection
+
+Day 4 focused on Linux permissions and ownership.
+
+I learned how Linux controls access to files and directories through read, write, and execute permissions.
+
+I also explored how symbolic and numeric permission modes work and how ownership is associated with users and groups.
+
+Understanding Linux permissions is important in cybersecurity because incorrectly configured permissions can expose files or allow unauthorized actions.
+
+**Day 4 : Completed! ;)

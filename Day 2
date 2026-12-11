@@ -1,0 +1,100 @@
+# Day 2 – Linux Processes and Services
+
+Today I learned about Linux processes and services, how to inspect running processes, and how to identify the programs currently operating on the system.
+
+**Today is DAY 2. I'm continuing my cybersecurity learning journey by understanding what runs inside a Linux system!**
+
+---
+
+## 1. Linux Commands – Processes and Services
+
+| Command | Usage / Explanation |
+|---|---|
+| `ps aux` | Displays a snapshot of currently running processes, including their users, process IDs, CPU and memory usage, and command names. |
+| `top` | Displays running processes and updates system resource usage in real time. |
+| `htop` | An interactive process-monitoring tool that presents process and resource information in a more visual interface. |
+| `systemctl --type=service --state=running` | Lists services that are currently running under systemd. |
+
+## 2. Understanding Linux Processes
+
+### 1. What is a process?
+
+A process is an instance of a program that is currently being executed by the operating system.
+
+For example, when a program starts running, the operating system creates a process for it.
+
+### 2. What is a PID?
+
+- PID stands for Process ID.
+- It is a unique identification number assigned to a process while it is running.
+- It helps the operating system and users identify and manage individual processes.
+
+### 3. Understanding `ps aux`
+
+The command `ps aux` displays information about running processes.
+
+Important fields include:
+
+- **USER:** The user account that owns the process.
+- **PID:** The process identification number.
+- **%CPU:** The percentage of CPU usage.
+- **%MEM:** The percentage of memory usage.
+- **STAT:** The current process state.
+- **COMMAND:** The command or program associated with the process.
+
+### 4. Understanding `top` and `htop`
+
+- `top` helps monitor running processes and system resource usage continuously.
+- `htop` provides an interactive view of processes and allows users to navigate the process list.
+
+These tools help identify processes that are consuming system resources.
+
+## 3. Understanding Linux Services
+
+A service is a background component that provides a particular function to the operating system or other applications.
+
+Examples include services responsible for networking, logging, and system management.
+
+### `systemctl`
+
+- `systemctl` is used to interact with the systemd service manager.
+- It can be used to inspect and manage services.
+- The command used today lists services that are currently running.
+
+**Command:**
+
+`systemctl --type=service --state=running`
+
+## 4. Day 2 – Practical Task
+
+As part of today's roadmap:
+
+- Run `ps aux`.
+- Explore `top` or `htop`.
+- List running services using `systemctl --type=service --state=running`.
+- Select three running processes.
+- Identify and explain their PID, owner, command, and why they may exist.
+
+## 5. Day 2 – Key Takeaways
+
+Today I learned how to:
+
+- Understand what a Linux process is.
+- Identify processes using their PIDs.
+- Inspect running processes using `ps aux`.
+- Monitor CPU and memory usage using `top` and `htop`.
+- Understand the difference between processes and services.
+- Identify running systemd services using `systemctl`.
+- Inspect process ownership and command information.
+
+## 6. Learning Reflection
+
+Day 2 focused on understanding the processes and services operating inside a Linux system.
+
+I learned that programs running on Linux are represented by processes, each with its own process ID and associated information.
+
+I also explored how Linux provides tools to monitor running processes and inspect background services.
+
+Understanding processes and services is important in cybersecurity because system investigation often involves identifying what is running, which user owns it, and whether its behaviour is expected.
+
+**Day 2 : Completed! ;)

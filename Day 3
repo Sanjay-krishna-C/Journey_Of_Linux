@@ -1,0 +1,114 @@
+# Day 3 – Linux Users, Groups, and Privileges
+
+Today I learned how Linux manages user accounts, groups, and privileges. I explored commands that help identify the current user and inspect account and group information.
+
+**Today is DAY 3. I'm learning how Linux controls user access and permissions!**
+
+---
+
+## 1. Linux Commands – Users and Groups
+
+| Command | Usage / Explanation |
+|---|---|
+| `whoami` | Displays the username of the currently logged-in user. |
+| `id` | Displays the current user's UID, GID, and group memberships. |
+| `groups` | Displays the groups to which a user belongs. |
+| `getent passwd` | Retrieves user account information from the system's configured account databases. |
+| `getent group` | Retrieves group information from the system's configured group databases. |
+
+## 2. Understanding Linux Users
+
+Linux is a multi-user operating system. It supports multiple user accounts, each with its own identity and access permissions.
+
+### 1. `whoami`
+
+- Displays the username of the current user.
+- Helps identify which account is being used in the current terminal session.
+
+### 2. `id`
+
+- Displays information about a user account.
+- Shows the User ID (UID), primary Group ID (GID), and supplementary groups.
+
+**Important terms:**
+
+- **UID:** A numerical identifier assigned to a user.
+- **GID:** A numerical identifier assigned to a group.
+- **Primary group:** The main group associated with a user account.
+- **Supplementary groups:** Additional groups that provide the user with group-based access.
+
+### 3. `groups`
+
+- Displays the groups associated with a user.
+- Helps understand which group-based permissions may apply to that user.
+
+## 3. Understanding Linux Account Databases
+
+### 1. `getent passwd`
+
+- Retrieves user account entries.
+- Displays information such as usernames, user IDs, group IDs, home directories, and login shells.
+- Uses the system's configured name-service databases.
+
+### 2. `getent group`
+
+- Retrieves group entries.
+- Displays group names, group IDs, and associated group members.
+
+## 4. Understanding Privileges
+
+Privileges determine what actions a user is allowed to perform on a Linux system.
+
+For example:
+
+- A regular user has permissions limited by the system's access rules.
+- The root account has administrative privileges.
+- `sudo` allows an authorized user to execute particular commands with elevated privileges.
+
+### Inspecting sudo policy safely
+
+The roadmap asks me to inspect sudo policy safely.
+
+The command `sudo -l` can be used to list the commands the current user is permitted to run through sudo. This is a practical way to inspect the current user's sudo permissions.
+
+## 5. Understanding User, Group, and Privilege
+
+| Term | Meaning |
+|---|---|
+| User | An account that identifies someone or a service operating on the system. |
+| Group | A collection of users used to manage access collectively. |
+| Privilege | The level of access or authority available to a user. |
+
+## 6. Day 3 – Practical Task
+
+As part of today's roadmap:
+
+- Use `whoami`, `id`, and `groups`.
+- Explore user account information using `getent passwd`.
+- Explore group information using `getent group`.
+- Inspect sudo policy safely.
+- Understand and explain the difference between a user, a group, and a privilege.
+
+## 7. Day 3 – Key Takeaways
+
+Today I learned how to:
+
+- Identify the currently logged-in user.
+- Inspect user IDs and group IDs.
+- Identify group memberships.
+- Retrieve Linux user account information.
+- Retrieve Linux group information.
+- Understand the purpose of sudo.
+- Distinguish between users, groups, and privileges.
+
+## 8. Learning Reflection
+
+Day 3 focused on Linux user management and access control.
+
+I learned that Linux uses users and groups to organize accounts and manage access to system resources.
+
+I also explored how privileges determine which actions an account can perform and why administrative access must be handled carefully.
+
+Understanding users, groups, and privileges is an important foundation for cybersecurity because access control is directly connected to system security.
+
+**Day 3 : Completed! ;)

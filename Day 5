@@ -1,0 +1,89 @@
+# Day 5 – Linux Logs and System Investigation
+
+Today I learned how Linux records system activity through logs and how to inspect system messages to understand what is happening on a machine.
+
+**Today is DAY 5. I'm learning how to investigate system activity through Linux logs!**
+
+---
+
+## 1. Understanding Linux
+
+Logs are records of events and activities that occur within an operating system or its services.
+
+They can contain information about:
+
+- System events.
+- Service activity.
+- Warnings and errors.
+- System startup and shutdown events.
+- Other activities recorded by applications and system components.
+
+Logs are useful when investigating unexpected behaviour because they provide recorded information about events that have occurred.
+
+## 2. Linux Commands – Log Investigation
+
+### 1. `journalctl -n 30 --no-pager`
+
+- `journalctl` is used to view logs collected by the systemd journal.
+- `-n 30` displays the most recent 30 log entries.
+- `--no-pager` displays the output directly in the terminal instead of opening an interactive pager.
+
+### 2. `journalctl -p warning`
+
+- Displays journal entries at the warning priority and more severe priority levels.
+- Helps identify warning and higher-priority messages in the system journal.
+
+### 3. `/var/log`
+
+- `/var/log` is a directory commonly used to store system and application log files.
+- Its contents depend on the Linux distribution and the applications installed.
+- Some logs may not be available on every system.
+
+## 3. Important Information to Record
+
+While investigating logs, the roadmap asks me to record the following information:
+
+| Information | Meaning                                                                  |
+| ----------- | ------------------------------------------------------------------------ |
+| Timestamp   | When the recorded event occurred.                                        |
+| Service     | The service or component associated with the message, when identifiable. |
+| Message     | The information recorded in the log entry.                               |
+| Uncertainty | Anything that cannot be confirmed from the available evidence.           |
+
+**Important Note:**
+
+A warning or error message does not automatically prove that a system has been compromised or that a particular service caused a problem. Log entries must be interpreted in context.
+
+## 4. Day 5 – Practical Task
+
+As part of today's roadmap:
+
+- Run `journalctl -n 30 --no-pager`.
+- Run `journalctl -p warning`.
+- Inspect `/var/log` where available.
+- Identify relevant timestamps, services, and messages.
+- Record anything that remains uncertain.
+- Save the commands and observations as practical evidence.
+
+## 5. Day 5 – Key Takeaways
+
+Today I learned how to:
+
+- Understand the purpose of Linux system logs.
+- View recent system journal entries.
+- Filter journal entries by warning priority.
+- Inspect the `/var/log` directory.
+- Identify timestamps and service-related messages.
+- Record observations without assuming that an unverified cause is confirmed.
+
+## 6. Learning Reflection
+
+Day 5 focused on logs and system investigation.
+
+I learned that Linux records system and service activity, which can help when investigating errors or unexpected behaviour.
+
+I also explored `journalctl` and the `/var/log` directory as sources of system information.
+
+An important part of log investigation is separating what the evidence actually shows from what I only suspect. Recording uncertainty helps avoid reaching conclusions without sufficient evidence.
+
+\*\*Day 5 : Completed! ;)

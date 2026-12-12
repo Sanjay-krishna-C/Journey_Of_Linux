@@ -1,0 +1,104 @@
+# Day 6 – Mini Investigation: Linux Host
+
+Today I applied the Linux fundamentals I learned during the previous days to investigate a harmless issue inside my own Linux virtual machine.
+
+**Today is DAY 6. I'm bringing together my Linux knowledge and learning how to investigate a system issue step by step!**
+
+---
+
+## 1. Understanding System Investigation
+
+System investigation involves examining a system to understand an issue, collecting relevant information, and identifying a possible cause.
+
+The goal is not to immediately change something or assume the cause. It is to observe the system, collect evidence, and make a reasonable assessment.
+
+## 2. Day 6 – Practical Investigation
+
+As part of today's roadmap, I need to investigate a harmless issue in my own Linux VM.
+
+Examples provided in the roadmap include:
+
+- A stopped service.
+- A full test directory.
+
+The investigation must be performed only inside my own virtual machine.
+
+### Investigation Process
+
+**1. Identify the issue**
+
+- Identify the harmless issue being investigated.
+- Understand what behaviour is unexpected.
+- Define what needs to be checked.
+
+**2. Collect commands and observations**
+
+- Run relevant commands to inspect the issue.
+- Record the commands used.
+- Save the outputs and observations.
+- Keep the collected information as evidence.
+
+**3. Identify the likely cause**
+
+- Review the collected information.
+- Identify what the observations suggest.
+- Distinguish between confirmed facts and possible explanations.
+
+**4. Decide on a safe next step**
+
+- Identify a reasonable next action.
+- Avoid making unnecessary system changes.
+- Ensure the next step is safe and appropriate for the local VM.
+
+## 3. Investigation Notes
+
+The roadmap requires the investigation to include the following:
+
+| Item | What to Record |
+|---|---|
+| Issue | The harmless issue investigated. |
+| Commands | Commands used during the investigation. |
+| Observations | Information collected from the system. |
+| Likely cause | The possible reason for the issue, supported by observations. |
+| Safe next step | A reasonable action to investigate or address the issue safely. |
+
+## 4. Day 6 – Practical Task
+
+As part of today's roadmap:
+
+- Investigate a harmless issue in my own Linux VM.
+- Collect the commands used during the investigation.
+- Record relevant observations.
+- Identify the likely cause.
+- Determine a safe next step.
+- Save the investigation notes and practical evidence.
+
+**Primary resource:** My own Linux VM.
+
+**Additional reference:** Write a short incident-style note using my own investigation.
+
+No external target is required for this task.
+
+## 5. Day 6 – Key Takeaways
+
+Today I learned how to:
+
+- Apply Linux fundamentals during a practical investigation.
+- Identify a harmless issue inside my own VM.
+- Collect commands and system observations.
+- Use evidence to identify a likely cause.
+- Distinguish confirmed information from assumptions.
+- Determine a safe next step.
+- Document an investigation in a structured way.
+
+## 6. Learning Reflection
+
+Day 6 focused on applying the Linux knowledge gained throughout the first week.
+
+Instead of studying commands individually, I used the idea of system investigation to bring together what I had learned about processes, services, users, permissions, and logs.
+
+I learned that investigating an issue requires more than simply running commands. It involves collecting evidence, understanding the observations, identifying a possible cause, and deciding what to do next.
+
+This is an important foundation for cybersecurity because investigations should be based on evidence rather than assumptions.
+
+**Day 6 : Completed! ;)

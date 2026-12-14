@@ -1,0 +1,31 @@
+#This is just for my perosnal understanding 
+
+Command	                When would you use it?
+
+journalctl              When investigating system events
+
+journalctl -b           When examining events from the current boot
+
+journalctl -u ssh	      When investigating the SSH service
+
+journalctl --since ...	When investigating a particular time period
+
+journalctl --grep=...	  When searching log messages for a phrase
+
+journalctl _COMM=sudo	  When filtering events by process name
+
+id	                    When checking a user's identity and groups
+
+ps aux	                When examining running processes
+
+ss -tuln	              When checking listening network ports
+                        Option	Meaning
+                        -t	    TCP sockets
+                        -u	    UDP sockets
+                        -l	    Listening sockets
+                        -n	    Numeric addresses and ports
+                        -p	    Show process information where available
+
+systemd                 It manages services and their states.
+
+journalctl -n 30 --no-pager   Inspect the 30 most recent systemd journal log entries.
